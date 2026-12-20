@@ -2,7 +2,7 @@
 
 Detects food ingredients in a fridge photo with YOLO26 and recommends recipes that use them.
 
-**Team:** Ceylin Akgül, Nihal Metin
+**Team:** Ceylin Akgül, Nihal Metin 
 **Course:** MTH 416 (Introduction to Visual Data Analysis), Istanbul Technical University, Fall 2026–27
 
 [Türkçe özet](#türkçe-özet)
